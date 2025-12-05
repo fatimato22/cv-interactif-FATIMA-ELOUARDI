@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+       <link rel="stylesheet"  href="style.css">
+       <nav class="nav justify-content-center bg-light p-3">
+       <a class="nav-link" href="#formation">Formation</a>
+       <a class="nav-link" href="#experiences">Expériences</a>
+       <a class="nav-link" href="#projets">Projets</a>
+      <a class="nav-link" href="#competences">Compétences</a>
+      <a class="nav-link" href="#interet">Centres d’intérêt</a>
+      </nav>     
+     </head>
+      <body>
+        <div id="progress-container">
+         <div id="progress-bar"></div>
+        </div>
+        <script>
+  const progressBar = document.getElementById('progress-bar');
+
+  window.addEventListener('scroll', () => {
+    const scrollTop = document.documentElement.scrollTop;
+    const scrollHeight = document.documentElement.scrollHeight - window.innerHeight; 
+    const scrollPercent = (scrollTop / scrollHeight) * 100; 
+    progressBar.style.width = scrollPercent + '%';
+  });
+</script>
+         <header class="p-3  d-flex justify-content-between align-items-center p-3 bg-light flex-wrap">
+            <a href="cv.pdf" download  id="btnDownload" class="btn btn-primary mb-2">télécharger cv(pdf)</a>
+               <div class="d-flex align-items-center m-2">
+                 <div class="nom me-3">
+                 
+                  <h1>
+                <p id="nom"> FATIMA EL OUARDI</p><br>
+              </h1> 
+              
+            </div>
+                  <div class="photo-header">
+              <img src="C:\Users\oelou\Desktop\reweb3/photo.png" class="rounded-circle" id="photoPerso">
+              </div>
+              
+            </div>
+              
+            <button class="navbar-toggler" type="button"
+           data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+          </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Formation</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Competences</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Experiences</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Projets</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Centres d'interet</a></li>
+      </ul>
+    </div>
+         </header>
+
+         <main>
+
+               <div class="container my-4">
+                 <div class="card shadow-sm hover-card p-3"> 
+                <h2 class="card-title scroll-animation" id="formation">Formation</h2>
+                <p class="card-text">
+                   
+                    2023 – 2027
+                         Licence en Informatique Appliquée féliere IA (IAP)<br>
+                        Faculté des Sciences Semlalia Marrakech – FSSM<br>
+                        Actuellement en 2ᵉ année du parcours IAP<br>
+                        Formation axée sur : développement web, algorithmique, bases de données, réseaux, systèmes informatiques
+                       Acquisition de compétences en programmation (C, Java, Python), technologies web (HTML, CSS, JavaScript) et outils professionnels (Linux, Git, UML)
+                   </p>
+                     </div> 
+                </div>
+                <div class="container my-4">
+                 <div class="card shadow-sm hover-card p-3"> 
+                
+                <h2 class="card-title scroll-animation" id="competences">Compétences</h2>
+              
+                 <h3>Bureautique</h3>
+                    <div class="skill">
+                    <span> Word</span> 
+                    <div class="skill-bar"><div class="skill-progress" data-progress="80%"></div></div>
+                     </div>
+                     <div class="skill">
+                     <span> Excel</span> 
+                    <div class="skill-bar"><div class="skill-progress" data-progress="85%"></div></div>
+                     </div> 
+                     <div class="skill">
+                     <span> PowerPoint</span> 
+                    <div class="skill-bar"><div class="skill-progress" data-progress="85%"></div></div>
+                     </div>
+                    
+                  <h3>Programmation</h3> 
+                   
+                        <div class="skill">
+                     <span> Html</span> 
+                    <div class="skill-bar"><div class="skill-progress" data-progress="90%"></div></div>
+                     </div>
+                        <div class="skill">
+                     <span> css</span> 
+                    <div class="skill-bar"><div class="skill-progress" data-progress="90%"></div></div>
+                     </div>
+                        <div class="skill">
+                     <span> JavaScript</span> 
+                    <div class="skill-bar"><div class="skill-progress" data-progress="40%"></div></div>
+                     </div>
+                        <div class="skill">
+                     <span> C</span> 
+                    <div class="skill-bar"><div class="skill-progress" data-progress="85%"></div></div>
+                     </div>
+                   
+                    <h3>Soft Skills</h3>
+                   
+                        <div class="skill">
+                     <span> Travail en équipe</span> 
+                    <div class="skill-bar"><div class="skill-progress" data-progress="85%"></div></div>
+                     </div>
+                        <div class="skill">
+                     <span> Communication</span> 
+                    <div class="skill-bar"><div class="skill-progress" data-progress="80%"></div></div>
+                     </div>
+                    </div>
+                </div> 
+
+                <script>
+                 function animateSkills() {
+                    const skills = document.querySelectorAll('.skill-progress');
+
+                    skills.forEach(skill => {
+                    const skillTop = skill.getBoundingClientRect().top;
+                    const triggerBottom = window.innerHeight * 0.85;
+
+                   if(skillTop < triggerBottom) {
+                   skill.style.width = skill.dataset.progress;
+                  } else {
+                  skill.style.width = '0'; 
+                 }
+                });
+                }
+
+               window.addEventListener('scroll', animateSkills);
+               animateSkills(); 
+              </script>
+                 
+                <div class="container my-4">
+                 <div class="card shadow-sm hover-card p-3">
+                <h2 class="card-title scroll-animation" id="experiences">Expériences</h2> 
+                
+                  2023 – 2027
+                     + Réalisation de plusieurs projets pratiques en développement informatique<br>
+
+                     + Analyse, modélisation UML (diagrammes de cas d’utilisation, activité, séquence, classes)<br>
+
+                     + Développement d’applications simples en C, Python et Java<br>
+
+                     + Création de pages web en HTML / CSS / JavaScript<br>
+
+                     + Manipulation de bases de données SQL<br>
+
+                     + Utilisation de Linux, commandes Bash, permissions, gestion de fichiers<br>
+                   </div> 
+                </div>
+                 <div class="container my-4">
+                 <div class="card shadow-sm hover-card p-3">
+                <h2 class="card-title scroll-animation" id="projets">Projets</h2>
+                <div class="sec_dyn">
+                   
+                    <p class="projet"> Projet 1 :</p> Développement d’un mini-site web<br>
+
+                   Création d’un site web statique utilisant HTML, CSS et JavaScript<br>
+
+                   Mise en place d’un design responsive avec Bootstrap<br>
+
+                   Ajout d’interactivité : menu dynamique, sections animées, formulaires<br>
+
+                   <p class="projet"> Projet 2 :</p> Application en langage C<br>
+
+                   Développement d’une application de gestion (étudiants / contacts / notes)<br>
+
+                   Utilisation de structures, fichiers, fonctions et pointeurs<br>
+
+                   Gestion des entrées utilisateur + affichage formaté<br>
+
+                   <p class="projet"> Projet 3 :</p> Mini-projet Python<br>
+
+                  Création d’un programme simple d’analyse ou traitement de données<br>
+
+                   Utilisation de listes, dictionnaires, boucles et fonctions<br>
+                    <div class="contenuCaché" style="display: none;">
+                     <p class="projet"> Projet 4 :</p> Base de données SQL<br>
+
+                    Conception d’une base de données (tables, relations, clés primaires)<br>
+
+                   Exécution de requêtes : SELECT, INSERT, UPDATE, DELETE<br>
+
+                    Utilisation de MySQL / SQLite dans un contexte académique<br>
+                    Les liens github :<br>
+                   <a href="https://github.com/fatimato22/gestion_hotel.git" target="_blank">Gestion_hotel</a> <br>
+                   <a href="https://github.com/FSSMUCA/tp4-web-fatimato22.git" target="_blank">Création de la Page d’Accueil d’un Site Web avec Bootstrap</a>
+                   </div> 
+                   <button id="bt">voir plus</button>
+                </div>
+                 </div> 
+                </div>
+                <script>
+                  const btn=document.getElementById("bt");
+                  const contenu = document.querySelector(".contenuCaché");
+                  btn.addEventListener("click",()=>{
+                     if(contenu.style.display ==="none"){
+                        contenu.style.display = "block";
+                     }
+                     else{
+                        contenu.style.display = "none";
+                        btn.textContent ="Voir plus";
+                     }
+                  });
+                </script>
+                <div class="container my-4">
+                 <div class="card shadow-sm hover-card p-3">
+                <h2 class="card-title scroll-animation" id="Centres d'intéret">Centres d'intéret </h2>
+               
+                    <h3>sport</h3>
+                    <h3>Voyage</h3>
+                    <h3>Lecture</h3>
+                 </div> 
+                </div>
+              <script>
+                 const sections = document.querySelectorAll('.scroll-animation');
+
+                function checkScroll() {
+                const triggerBottom = window.innerHeight * 0.85; 
+
+               sections.forEach(section => {
+              const sectionTop = section.getBoundingClientRect().top;
+
+             if(sectionTop < triggerBottom) {
+             section.classList.add('active');
+            } else {
+            section.classList.remove('active'); 
+          }
+         });
+         }
+
+        window.addEventListener('scroll', checkScroll);
+       checkScroll();
+      </script>
+
+
+            </main>
+            
+            <footer><button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#contact">
+                Contact
+           </button>
+           <div class="modal fade " id="contact" tabindex="-1">
+            <div class="modal-dialog">
+               <div class="modal-content">
+                  <div class="modal-header">
+                    <h4 class="modal-title">contactez-moi</h4>
+                     <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                  </div>
+                  <div class="modal-body">
+                     <form>
+                       <label> Nom Prénom :</label>
+                       <input type="text" class="form-control">
+                       <label class="mt-2"> Email :</label>
+                       <input type="email" class="form-control">
+                       <label class="mt-2"> Message :</label>
+                       <textarea class="form-control" rows="4"></textarea>
+                     </form>
+                  </div>
+                  <div class="modal-footer">
+                     <button class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                     <button class="btn btn-primary">Envoyer</button>
+                  </div>
+               </div>
+            </div>
+           </div>
+         </footer>
+         <script>
+          a=document.getElementById("formation");
+          b=document.getElementById("experiences");
+          c=document.getElementById("projets");
+          d=document.getElementById("competences");
+          e=document.getElementById("Centres d'intéret");
+          f=document.getElementById("nom");
+          
+          a.addEventListener('mouseover',(event)=>{
+            alert("Bienvenue dans la section Formation ");
+  
+          });
+          b.addEventListener('mouseover',(event)=>{
+            alert("Bienvenue dans la section experiences ");
+          });
+          c.addEventListener('mouseover',(event)=>{
+            alert("Bienvenue dans la section projets ");
+
+          });
+          d.addEventListener('mouseover',(event)=>{
+            alert("Bienvenue dans la section competences ");
+          });
+          e.addEventListener('mouseover',(event)=>{
+            alert("Bienvenue dans la section Centres d'intéret ");
+          });
+          f.addEventListener('mouseover',(event)=>{
+            event.target.style.color="#3498db";
+  
+          });
+
+         </script>
+
+        </body>
+   
+</html>
